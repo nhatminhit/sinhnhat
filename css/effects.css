@@ -1,0 +1,113 @@
+/* === EFFECTS CSS === */
+
+/* Page entrance animation */
+.page.visible {
+  animation: page-appear 0.6s ease-out;
+}
+@keyframes page-appear {
+  from { opacity: 0.5; }
+  to { opacity: 1; }
+}
+
+/* Letter typewriter cursor */
+.letter-body.typing::after {
+  content: '|';
+  animation: blink 0.7s step-end infinite;
+  color: var(--deep-pink);
+  font-weight: 700;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Page turn shadow during flip */
+.page.flipping {
+  filter: brightness(0.9);
+}
+
+/* Photo entrance */
+.photo-frame {
+  opacity: 0;
+  transform: rotate(-5deg) scale(0.9);
+  transition: opacity 0.6s ease 0.3s, transform 0.6s ease 0.3s;
+}
+.page-active .photo-frame {
+  opacity: 1;
+  transform: rotate(-2deg) scale(1);
+}
+
+/* Letter entrance */
+.letter-content {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease 0.5s, transform 0.6s ease 0.5s;
+}
+.page-active .letter-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Sticker pop */
+.sticker {
+  opacity: 0;
+  transform: scale(0) rotate(0deg);
+  transition: opacity 0.3s ease 0.8s, transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.8s;
+}
+.page-active .sticker {
+  opacity: 0.7;
+  transform: scale(1) rotate(var(--sticker-rot, 15deg));
+}
+
+/* Candle page special effects */
+.cake {
+  opacity: 0;
+  transform: scale(0.7);
+  transition: opacity 0.6s ease 0.3s, transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.3s;
+}
+.page-active .cake {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Glow effect for candle page — dark background */
+.candle-spread .page-front {
+  animation: warm-glow 3s ease-in-out infinite alternate;
+}
+@keyframes warm-glow {
+  from { box-shadow: inset 0 0 60px rgba(255,140,0,0.08); }
+  to { box-shadow: inset 0 0 80px rgba(255,140,0,0.15); }
+}
+
+/* Final page entrance */
+.final-title {
+  opacity: 0;
+  transform: scale(0.5);
+  transition: opacity 0.8s ease 0.3s, transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.3s;
+}
+.final-name {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease 0.6s, transform 0.6s ease 0.6s;
+}
+.final-heart {
+  opacity: 0;
+  transform: scale(0);
+  transition: opacity 0.5s ease 0.9s, transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.9s;
+}
+.final-subtitle {
+  opacity: 0;
+  transition: opacity 0.6s ease 1.2s;
+}
+.replay-btn {
+  opacity: 0;
+  transition: opacity 0.6s ease 1.5s;
+}
+.page-active .final-title,
+.page-active .final-name,
+.page-active .final-heart,
+.page-active .final-subtitle,
+.page-active .replay-btn {
+  opacity: 1;
+  transform: none;
+}

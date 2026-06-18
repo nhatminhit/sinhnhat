@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Phương Anh 🌸</title>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/flipbook.css">
+  <link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+  <div class="stars-bg" id="starsBg"></div>
+  <canvas id="fireworksCanvas"></canvas>
+  <canvas id="confettiCanvas"></canvas>
+
+  <button class="music-btn" id="musicBtn" title="Play/Pause Music">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M9 18V5l12-2v13"/>
+      <circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+    </svg>
+  </button>
+
+  <div class="book-scene">
+    <div class="book" id="book">
+
+      <!-- TRANG BÌA -->
+      <div class="page cover" id="pageCover">
+        <div class="page-front">
+          <div class="cover-content">
+            <div class="cover-sparkle">✨</div>
+            <h1 class="cover-title">Happy Birthday</h1>
+            <h2 class="cover-name">Phương Anh</h2>
+            <div class="cover-date">19 / 06 / 2026</div>
+            <div class="cover-subtitle">Mở quyển nhật ký này nhé 💕</div>
+            <div class="cover-hint">Click để mở</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 1: 1.jpg — áo bunny dễ thương -->
+      <div class="page" id="page1">
+        <div class="page-front">
+          <div class="spread">
+            <div class="spread-left">
+              <div class="photo-frame">
+                <img src="assets/images/1.jpg" alt="Kỷ niệm" class="photo">
+                <div class="washi-tape"></div>
+                <div class="date-tag">Dễ thương</div>
+              </div>
+            </div>
+            <div class="spread-right">
+              <div class="page-number">1</div>
+              <div class="letter-content">
+                <h3 class="letter-title">Dễ thương quá em ơi...</h3>
+                <p class="letter-body">Nhìn em trong bộ đồ dễ thương đó, tim anh chỉ muốn tan chảy. Đôi mắt long lanh, nụ cười tinh nghịch — chẳng hiểu sao mỗi lần ngắm ảnh em, anh lại thấy thế giới này đẹp đến lạ.</p>
+                <div class="sticker sticker-heart">❤️</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 2: 2.jpg — váy đen -->
+      <div class="page" id="page2">
+        <div class="page-front">
+          <div class="spread">
+            <div class="spread-left">
+              <div class="photo-frame">
+                <img src="assets/images/2.jpg" alt="Kỷ niệm" class="photo">
+                <div class="washi-tape tape-2"></div>
+                <div class="date-tag">Xinh đẹp</div>
+              </div>
+            </div>
+            <div class="spread-right">
+              <div class="page-number">2</div>
+              <div class="letter-content">
+                <h3 class="letter-title">Đơn giản mà đẹp...</h3>
+                <p class="letter-body">Chẳng cần lộng lẫy, chỉ cần em mặc chiếc váy đen thôi cũng đủ khiến anh ngắm mãi. Vẻ đẹp của em nhẹ nhàng, sâu lắng — như một bài hát anh không muốn ngừng nghe.</p>
+                <div class="sticker sticker-star">⭐</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 3: IMG_1369.JPG — tiệc cưới váy trắng -->
+      <div class="page" id="page3">
+        <div class="page-front">
+          <div class="spread">
+            <div class="spread-left">
+              <div class="photo-frame">
+                <img src="assets/images/IMG_1369.JPG" alt="Kỷ niệm" class="photo">
+                <div class="washi-tape tape-3"></div>
+                <div class="date-tag">Lộng lẫy</div>
+              </div>
+            </div>
+            <div class="spread-right">
+              <div class="page-number">3</div>
+              <div class="letter-content">
+                <h3 class="letter-title">Em xinh quá...</h3>
+                <p class="letter-body">Ánh đèn rực rỡ phía sau cũng không thể nào sáng bằng nụ cười của em. Anh ngắm ảnh này cả trăm lần mà vẫn chưa muốn rời mắt. Em có biết mình đẹp đến nhường nào không?</p>
+                <div class="sticker sticker-flower">🌸</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 4: IMG_1371.JPG — pose nghiêng -->
+      <div class="page" id="page4">
+        <div class="page-front">
+          <div class="spread">
+            <div class="spread-left">
+              <div class="photo-frame">
+                <img src="assets/images/IMG_1371.JPG" alt="Kỷ niệm" class="photo">
+                <div class="washi-tape tape-4"></div>
+                <div class="date-tag">Ngây thơ</div>
+              </div>
+            </div>
+            <div class="spread-right">
+              <div class="page-number">4</div>
+              <div class="letter-content">
+                <h3 class="letter-title">Đôi mắt ấy...</h3>
+                <p class="letter-body">Không cần son phấn, không cần váy lộng lẫy — em vẫn đẹp nhất là khi em cười. Nụ cười ấy là điều anh yêu nhất trên đời này, Phương Anh ạ.</p>
+                <div class="sticker sticker-heart">💖</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 5: IMG_1373.JPG — selfie -->
+      <div class="page" id="page5">
+        <div class="page-front">
+          <div class="spread">
+            <div class="spread-left">
+              <div class="photo-frame">
+                <img src="assets/images/IMG_1373.JPG" alt="Kỷ niệm" class="photo">
+                <div class="washi-tape"></div>
+                <div class="date-tag">Tự nhiên</div>
+              </div>
+            </div>
+            <div class="spread-right">
+              <div class="page-number">5</div>
+              <div class="letter-content">
+                <h3 class="letter-title">Em dễ thương lắm...</h3>
+                <p class="letter-body">Cái cách em nghiêng đầu, cái cách em cười tinh nghịch... Anh ngắm không bao giờ chán. Em có biết rằng mỗi bức ảnh của em là món quà lớn nhất với anh không?</p>
+                <div class="sticker sticker-star">⭐</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 6: IMG_1374.JPG — ảnh dễ thương -->
+      <div class="page" id="page6">
+        <div class="page-front">
+          <div class="spread">
+            <div class="spread-left">
+              <div class="photo-frame">
+                <img src="assets/images/IMG_1374.JPG" alt="Kỷ niệm" class="photo">
+                <div class="washi-tape tape-2"></div>
+                <div class="date-tag">Dịu dàng</div>
+              </div>
+            </div>
+            <div class="spread-right">
+              <div class="page-number">6</div>
+              <div class="letter-content">
+                <h3 class="letter-title">Góc nghiêng hoàn hảo...</h3>
+                <p class="letter-body">Anh cứ ngỡ mình đã quen với vẻ đẹp của em rồi, nhưng mỗi lần thấy một bức ảnh mới, tim anh lại ngừng đập. Góc nào của em cũng đẹp, nhưng đẹp nhất vẫn là khi em cười.</p>
+                <div class="sticker sticker-flower">🌸</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 7: IMG_1411.JPG — chân dung -->
+      <div class="page" id="page7">
+        <div class="page-front">
+          <div class="spread">
+            <div class="spread-left">
+              <div class="photo-frame">
+                <img src="assets/images/IMG_1411.JPG" alt="Kỷ niệm" class="photo">
+                <div class="washi-tape tape-3"></div>
+                <div class="date-tag">Thương lắm</div>
+              </div>
+            </div>
+            <div class="spread-right">
+              <div class="page-number">7</div>
+              <div class="letter-content">
+                <h3 class="letter-title">Người con gái anh yêu...</h3>
+                <p class="letter-body">Cảm ơn em đã sinh ra và đến bên anh. Mỗi bức ảnh của em là một mảnh ghép của trái tim anh. Happy Birthday Phương Anh — anh yêu em!</p>
+                <div class="sticker sticker-heart">❤️</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG 8: Bánh kem + thổi nến -->
+      <div class="page" id="page8">
+        <div class="page-front">
+          <div class="spread candle-spread">
+            <div class="page-number">8</div>
+            <div class="candle-section">
+              <h3 class="candle-title">Happy Birthday Phương Anh!</h3>
+              <div class="cake" id="cake">
+                <div class="cake-layer cake-bottom"></div>
+                <div class="cake-layer cake-middle"></div>
+                <div class="cake-layer cake-top"></div>
+                <div class="candles">
+                  <div class="candle-group">
+                    <div class="candle" data-index="0"><div class="flame"></div><div class="smoke"></div></div>
+                    <div class="candle" data-index="1"><div class="flame"></div><div class="smoke"></div></div>
+                    <div class="candle" data-index="2"><div class="flame"></div><div class="smoke"></div></div>
+                    <div class="candle" data-index="3"><div class="flame"></div><div class="smoke"></div></div>
+                    <div class="candle" data-index="4"><div class="flame"></div><div class="smoke"></div></div>
+                  </div>
+                </div>
+                <div class="sprinkles"></div>
+              </div>
+              <div class="wish-message" id="wishMessage">
+                <p>Chúc mừng sinh nhật Phương Anh! 🎂🎉</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANG CUỐI: Final -->
+      <div class="page final" id="pageFinal">
+        <div class="page-front">
+          <div class="final-content">
+            <div class="hearts-container" id="heartsContainer"></div>
+            <h1 class="final-title">I Love You</h1>
+            <h2 class="final-name">Phương Anh</h2>
+            <div class="final-heart">❤️</div>
+            <div class="final-subtitle">Anh không biết nói gì hơn ngoài hai chữ cảm ơn — cảm ơn vì em đã sinh ra, cảm ơn vì em đã đến bên anh. Anh yêu em nhiều lắm, ngày nào cũng yêu!</div>
+            <button class="replay-btn" id="replayBtn">📖 Đọc lại từ đầu</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- .book -->
+
+    <button class="nav-arrow nav-prev" id="navPrev" title="Trang trước">‹</button>
+    <button class="nav-arrow nav-next" id="navNext" title="Trang sau">›</button>
+
+    <div class="page-indicator" id="pageIndicator"></div>
+  </div><!-- .book-scene -->
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="https://happybirthdayvip.onrender.com/assets/audios/Happy%20Birthday%20to%20You%20%20-%20AMEE%20x%20Ho%C3%A0ng%20D%C5%A9ng.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="start-overlay" id="startOverlay">
+    <div class="start-content">
+      <div class="start-sparkle">✨</div>
+      <h2>Happy Birthday</h2>
+      <p>Phương Anh</p>
+      <button class="start-btn" id="startBtn">💕 Bắt đầu</button>
+    </div>
+  </div>
+
+  <script src="js/fireworks.js"></script>
+  <script src="js/confetti.js"></script>
+  <script src="js/candle.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/flipbook.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</body>
+</html>
