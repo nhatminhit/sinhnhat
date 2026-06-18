@@ -142,9 +142,10 @@
 }
 .photo {
   width: 100%; height: auto;
-  aspect-ratio: 4/3;
-  object-fit: cover;
+  max-height: 340px;
+  object-fit: contain;
   display: block;
+  background: #f5f0eb;
 }
 
 /* Washi tape */
